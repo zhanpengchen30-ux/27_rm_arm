@@ -37,3 +37,21 @@ Thumbs.db
 
 # ===== AI 助手的本地工作记录（不入库）=====
 .workbuddy/
+.agents/
+
+# ===== 编译/工具日志（每次构建都会变，只在本机留档）=====
+*.log
+*.log.lock
+
+# ===== IDE 生成的备份副本 =====
+*.ins_backup
+
+# ===== 历史快照目录（整份 arm.c 备份，靠 git 历史就够）=====
+Backup_CAN1M/
+Modules/_backup_*/
+*_备份_*.md
+
+# ===== 探针采样与调试截图（只在本机留档）=====
+emberprobe-live-*.csv
+problems_zoom_*.png
+term_zoom.png
